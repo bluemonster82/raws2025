@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site Layout</title>
+
+    <!-- Global Styles (shared by all pages) -->
+    <style>
+        :root {
+            --bg: #0f172a;
+            --bg-light: #111827;
+            --primary: #38bdf8;
+            --text: #e5e7eb;
+            --muted: #9ca3af;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+        }
+
+        header {
+            background: var(--bg-light);
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #1f2933;
+        }
+
+            header h1 {
+                font-size: 1.25rem;
+                color: var(--primary);
+            }
+
+        nav a {
+            margin-left: 1.5rem;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+        }
+
+            nav a:hover {
+                color: var(--primary);
+            }
+
+        main {
+            display: grid;
+            grid-template-columns: 240px 1fr;
+            min-height: 100%;
+        }
+
+        aside {
+            background: #020617;
+            padding: 1.5rem;
+            border-right: 1px solid #1f2933;
+        }
+
+            aside ul {
+                list-style: none;
+            }
+
+            aside li {
+                margin-bottom: 1rem;
+            }
+
+            aside a {
+                text-decoration: none;
+                color: var(--muted);
+            }
+
+                aside a:hover {
+                    color: var(--primary);
+                }
+
+        section#content {
+            padding: 2rem;
+        }
+
+        footer {
+            background: var(--bg-light);
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.875rem;
+            color: var(--muted);
+            border-top: 1px solid #1f2933;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            aside {
+                display: none;
+            }
+
+            nav a {
+                margin-left: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header (same on all pages) -->
+    <header>
+        <h1>My Website</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Layout -->
+    <main>
+        <!-- Sidebar -->
+        <aside>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </aside>
+
+        <!-- Dynamic Page Content -->
+        <section id="content">
+            <!-- CHANGE ONLY THIS PART PER PAGE -->
+            <h2>Page Title</h2>
+            <p>
+                This is the page-specific content. The header, sidebar, and footer stay the same
+                across your entire site.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 My Website. All rights reserved.
+    </footer>
+
+</body>
+</html>

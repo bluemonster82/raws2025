@@ -1,0 +1,24 @@
+{
+  "categories": [
+    {
+      "id": "road-rail",
+      "name": "Road-Rail Vehicles",
+      "description": "High-performance vehicles for maintenance and inspection"
+    },
+    {
+      "id": "specialist-equipment",
+      "name": "Specialist Equipment",
+      "description": "Precision-engineered equipment for railway operations"
+    },
+    {
+      "id": "attachments",
+      "name": "Hydraulic Attachments",
+      "description": "Add-ons and attachments to enhance efficiency"
+    },
+    {
+      "id": "access-systems",
+      "name": "Track Access Systems",
+      "description": "Safe and efficient track access solutions"
+    }
+  ]
+}

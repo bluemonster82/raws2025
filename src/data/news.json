@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "New Rail Vehicle Delivered",
+    "date": "2025-12-15",
+    "summary": "We have delivered our latest Road-Rail maintenance vehicle to Network Rail.",
+    "image": "/images/news1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Award for Innovation",
+    "date": "2025-11-30",
+    "summary": "Rail-Ability Ltd wins UK engineering award for innovation in railway machinery.",
+    "image": "/images/news2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Award for Innovation",
+    "date": "2025-1-3",
+    "summary": "Rail-Ability Ltd wins UK engineering award for innovation in railway machinery.",
+    "image": "/images/news3.jpg"
+  }
+]
